@@ -4,8 +4,8 @@
 # - 2) Construct four different source datasets, excluding the target one
 
 library(HMDHFDplus)
-username <- "f.ungolo@unsw.edu.au"
-password <- "fUngolo!89"
+username <- "XXXX"
+password <- "XXXX"
 
 # - List countries
 europe <- c("AUT","BEL","CHE","CZE","DNK","ESP","FIN","FRATNP","GBR_NP", "HUN","ITA",'LUX', "NLD","NOR","POL","PRT","SWE")
@@ -37,7 +37,7 @@ Em_list <- list()
 Df_list <- list()
 Ef_list <- list()
 
-for (ctry in europe) {
+for (ctry in europe) {https://github.com/ungolof/l1reg/blob/main/DataSource.R
   
   cat("Downloading", ctry, "\n")
   
