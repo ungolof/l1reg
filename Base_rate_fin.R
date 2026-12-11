@@ -4,7 +4,7 @@
 
 library(mvtnorm)
 
-source(BR_functions.R)
+source("BR_functions.R")
 
 n_sim <- 100 # number of simulation
 
